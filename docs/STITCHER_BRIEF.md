@@ -54,10 +54,12 @@ non negoziabili:
   delle lenti). Chiedi all'utente un pro.prj reale. Finché il significato dei
   campi non è chiaro, lavora dietro un'interfaccia "Calibration" con un provider
   mock, così il resto della pipeline avanza.
-- Nella cartella di una ripresa sulla memoria principale (SD0 o SSD) ci sono
-  anche origin_N_lrv.mp4 (versioni a bassa risoluzione di ogni lente, MP4
-  H.264 standard, non cifrati) e preview.mp4: utili per provare la pipeline
-  senza spostare i file a piena risoluzione.
+- Nella cartella di una ripresa sulla SD0 ci sono anche origin_N_lrv.mp4
+  (versioni a bassa risoluzione di ogni lente, MP4 H.264 standard, non
+  cifrati) e preview.mp4: utili per provare la pipeline senza spostare i file
+  a piena risoluzione. **Sull'SSD no** (profilo `titan_ssd`, misurato:
+  `SVS_SSD_USB_CHANGES.md`): solo origin_1..8.mp4 e pro.prj. Questa riga
+  diceva «SD0 o SSD», ed era falsa per l'SSD.
 - Il GPS NON influenza la geometria dello stitching: la geometria dipende da
   calibrazione (pro.prj) + IMU (orientamento/stabilizzazione). Il GPS è solo
   metadato (CAMM). Quindi i worker fanno PIXEL; la CAMM/GPS si scrive in fase di

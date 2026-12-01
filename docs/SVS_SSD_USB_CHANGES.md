@@ -21,6 +21,16 @@ secondo, così restano entrambe le soluzioni: street-view-suite, branch
 Si carica come gli altri: DeskApp → Settings → Camera module → load a profile
 (vale per tutta la flotta).
 
+**Dicembre 2026: va in produzione** (decisione di Kiko n. 34: una volta al
+100% sarà la camera di produzione della SVS mobile, poi le altre camere).
+Fino ad allora il commit stava solo sul ramo qui sopra, mentre questo
+documento lo chiamava fatto: ora è anche su `ccr-6722b0d3-5cwfu9` di
+street-view-suite, che va in `main` con la sua PR. Con lui:
+`tools/camera-probe/camera_gpx.py` legge la traccia GPS della camera da un
+originale a piena risoluzione quando la ripresa non ha i proxy — sull'SSD non
+li ha, e prima una ripresa senza la traccia del tablet restava senza nessuna
+traccia (vedi qui sotto, «niente `origin_N_lrv.mp4`»).
+
 ## Perché il tablet oggi non registra su SSD (09/11)
 
 Collegamento solo USB riuscito: il tablet vede `ethernet · eth1 ·
